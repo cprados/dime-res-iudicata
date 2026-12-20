@@ -546,52 +546,6 @@
       >
     >
   >
-  <TRACK {5461B846-BF21-4E10-AB7A-4038AB7D6424}
-    NAME "Bombo (refuerzo)"
-    PEAKCOL 19409066
-    BEAT -1
-    AUTOMODE 0
-    VOLPAN 0.5 0 -1 -1 1
-    MUTESOLO 0 0 0
-    IPHASE 0
-    PLAYOFFS 0 1
-    ISBUS 0 0
-    BUSCOMP 0 0 0 0 0
-    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
-    LANEREC -1 -1 -1 0
-    SEL 0
-    REC 0 0 1 0 0 0 0 0
-    TRACKHEIGHT 0 0 0 0 0 0 0
-    INQ 0 0 0 0.5 100 0 0 100
-    NCHAN 2
-    FX 1
-    TRACKID {5461B846-BF21-4E10-AB7A-4038AB7D6424}
-    PERF 0
-    MIDIOUT -1 -1
-    MAINSEND 1 0
-    <ITEM
-      POSITION 29
-      SNAPOFFS 0
-      LENGTH 248.866667
-      LOOP 1
-      ALLTAKES 0
-      FADEIN 1 0.03 0 1 0 0 0 1 0 0 1 0 0
-      FADEOUT 1 0.5 0 1 0 0 0 1 0 0 1 0 0
-      MUTE 0 0
-      SEL 0
-      IGUID {EFEC6851-D00A-4E5E-BD84-900D559B8274}
-      IID 7
-      NAME "1_1_09 Dime (CD)_(Drums)_(Kick).wav"
-      VOLPAN 1 0 1 -1
-      SOFFS 29
-      PLAYRATE 1 1 0 -1 0 0.0025
-      CHANMODE 0
-      GUID {57183EAA-739A-4776-BB99-15B825BAB65A}
-      <SOURCE WAVE
-        FILE "..\02_Pistas_separadas\Bateria_bombo.wav"
-      >
-    >
-  >
   <TRACK {93412278-1CB5-4941-B228-EACF8E4EE4D4}
     NAME "Caja nueva (Sitala)"
     PEAKCOL 20724966
@@ -966,7 +920,7 @@
     MUTESOLO 1 0 0
     IPHASE 0
     PLAYOFFS 0 1
-    ISBUS 0 0
+    ISBUS 2 -1
     BUSCOMP 0 0 0 0 0
     SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
     LANEREC -1 -1 -1 0
@@ -1609,52 +1563,6 @@
         E 1327 99 24 4d
         E 120 89 24 00
         E 960 b0 7b 00
-      >
-    >
-  >
-  <TRACK {9B89FF66-2874-4ED9-B308-9E7DE95A640E}
-    NAME "Caja (refuerzo)"
-    PEAKCOL 19409066
-    BEAT -1
-    AUTOMODE 0
-    VOLPAN 0.5 0 -1 -1 1
-    MUTESOLO 0 0 0
-    IPHASE 0
-    PLAYOFFS 0 1
-    ISBUS 2 -1
-    BUSCOMP 0 0 0 0 0
-    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
-    LANEREC -1 -1 -1 0
-    SEL 0
-    REC 0 0 1 0 0 0 0 0
-    TRACKHEIGHT 0 0 0 0 0 0 0
-    INQ 0 0 0 0.5 100 0 0 100
-    NCHAN 2
-    FX 1
-    TRACKID {9B89FF66-2874-4ED9-B308-9E7DE95A640E}
-    PERF 0
-    MIDIOUT -1 -1
-    MAINSEND 1 0
-    <ITEM
-      POSITION 29
-      SNAPOFFS 0
-      LENGTH 248.866667
-      LOOP 1
-      ALLTAKES 0
-      FADEIN 1 0.03 0 1 0 0 0 1 0 0 1 0 0
-      FADEOUT 1 0.5 0 1 0 0 0 1 0 0 1 0 0
-      MUTE 0 0
-      SEL 0
-      IGUID {8652140C-C19D-431F-9495-C162E4A77F01}
-      IID 8
-      NAME "1_1_09 Dime (CD)_(Drums)_(Snare).wav"
-      VOLPAN 1 0 1 -1
-      SOFFS 29
-      PLAYRATE 1 1 0 -1 0 0.0025
-      CHANMODE 0
-      GUID {54EE4DF4-6786-47FF-8197-8D20388196F8}
-      <SOURCE WAVE
-        FILE "..\02_Pistas_separadas\Bateria_caja.wav"
       >
     >
   >
