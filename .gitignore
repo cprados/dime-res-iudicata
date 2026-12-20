@@ -1,0 +1,20 @@
+# Se regeneran o son de este equipo
+peaks/
+*.reapeaks
+Backups/
+*.rpp-bak
+_tmp_*
+__pycache__/
+.claude/settings.local.json
+
+# Descartes pendientes de borrar
+_Para_borrar/
+
+# Capturas de ampli de TONE3000: no redistribuir
+NAM/
+
+# Notas de cada equipo
+CLAUDE.local.md
+
+# Samples comerciales (Drumdrops): no redistribuir
+Recursos/Samples_bateria/
