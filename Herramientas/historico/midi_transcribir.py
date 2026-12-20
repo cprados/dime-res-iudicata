@@ -1,13 +1,15 @@
 import numpy as np, librosa, pretty_midi, mido, os, soundfile as sf
 
 SR = 22050
-grid = np.load('beats.npy')           # beat times (s), one per quarter note
-D = 'C:/Users/grupo/OneDrive/Escritorio/Dime/MIDI_v2'
+grid = np.load('beats_s.npy')
+K0 = 3  # beat index of first bar downbeat
+M = (4 - K0 % 4) % 4 or 4  # lead-in beats before grid[0]           # beat times (s), one per quarter note
+D = 'C:/Users/grupo/OneDrive/Escritorio/Dime/MIDI_v3'
 os.makedirs(D, exist_ok=True)
 
 beat_idx = np.arange(len(grid))
 # beat positions: 0 at t=0, 1 at grid[0], 1+i at grid[i]  (same map as the MIDI tempo track)
-T = np.concatenate([[0.0], grid])
+T = np.concatenate([np.linspace(0, grid[0], M + 1)[:-1], grid])
 B = np.arange(len(T), dtype=float)
 P = grid[-1] - grid[-2]
 def t2b(t):
@@ -16,7 +18,7 @@ def t2b(t):
 def b2t(b):
     b = float(b)
     return float(np.interp(b, B, T)) if b <= B[-1] else T[-1] + (b - B[-1]) * P
-def q(t, div=4):  # quantize to 1/div of a beat (4 -> semicorcheas)
+def q(t, div=3):  # quantize to 1/3 of the dotted-quarter beat (corcheas en 12/8)
     return b2t(np.round(t2b(t) * div) / div)
 
 def audio_onsets(s):
@@ -64,11 +66,11 @@ def poly_notes(s):
         out.append([n.start, n.end, n.pitch, n.velocity])
     return out
 
-def quantize(notes, min_len=0.25):
+def quantize(notes, min_len=1/3, div=3):
     res = []
     for a, b, p, v in notes:
-        qa = q(a)
-        qb = q(b)
+        qa = q(a, div)
+        qb = q(b, div)
         if t2b(qb) - t2b(qa) < min_len:          # at least a semicorchea
             qb = b2t(t2b(qa) + min_len)
         res.append([qa, qb, p, v])
@@ -96,28 +98,17 @@ def mono_fix(notes):
 
 # ---------- write MIDI with tempo map ----------
 TPB = 480
+BT = 720  # ticks per dotted-quarter beat
 def write(tracks, path):
     mf = mido.MidiFile(ticks_per_beat=TPB)
     t0 = mido.MidiTrack(); mf.tracks.append(t0)
-    t0.append(mido.MetaMessage('time_signature', numerator=4, denominator=4, time=0))
-    # first beat may not be at 0: first segment uses the first beat period
-    first = grid[0]
-    period0 = grid[1] - grid[0]
-    lead_beats = first / period0
-    # tempo events: one per beat
-    events = []
-    # lead-in: place grid[0] at beat position round(lead_beats)? keep exact by tempo
-    events.append((0, mido.bpm2tempo(60 / period0) if lead_beats < 1e-6 else int(first / 1 * 1e6)))
-    # we treat time 0..grid[0] as exactly 1 beat, then 1 beat per grid interval
-    tick = TPB
-    for i in range(len(grid) - 1):
-        events.append((tick, int((grid[i + 1] - grid[i]) * 1e6)))
-        tick += TPB
+    t0.append(mido.MetaMessage('time_signature', numerator=12, denominator=8, time=0))
     prev = 0
-    for tk, tempo in events:
-        t0.append(mido.MetaMessage('set_tempo', tempo=tempo, time=tk - prev)); prev = tk
+    for i in range(len(T) - 1):
+        us_per_quarter = int((T[i + 1] - T[i]) / 1.5 * 1e6)
+        t0.append(mido.MetaMessage('set_tempo', tempo=us_per_quarter, time=i * BT - prev)); prev = i * BT
     def sec2tick(t):
-        return int(round(t2b(t) * TPB))
+        return int(round(t2b(t) * BT))
     for ch, (name, prog, notes) in enumerate(tracks):
         tr = mido.MidiTrack(); mf.tracks.append(tr)
         tr.append(mido.MetaMessage('track_name', name=name, time=0))
@@ -134,9 +125,11 @@ def write(tracks, path):
 # quantization note: grid[0]..: time 0 -> first beat is treated as beat 0 of tempo map but
 # offset by one lead-in beat; t2b uses grid indices directly, consistent for quantization.
 
-bass = mono_fix(quantize(bass_notes(), 0.25))
-piano = quantize(poly_notes('piano'))
-guitar = quantize(poly_notes('guitar'))
+bass = mono_fix(quantize(bass_notes()))
+import sys
+PD = int(sys.argv[1]) if len(sys.argv) > 1 else 6
+piano = quantize(poly_notes('piano'), 1/3, PD)
+guitar = quantize(poly_notes('guitar'), 1/3, PD)
 tracks = [('Bajo', 33, bass), ('Piano', 0, piano), ('Guitarra (guia)', 29, guitar)]
 names = {'Bajo': 'Dime_bajo', 'Piano': 'Dime_piano', 'Guitarra (guia)': 'Dime_guitarra_guia'}
 for t in tracks:
