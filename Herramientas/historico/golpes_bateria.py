@@ -20,15 +20,15 @@ def hits(name,minsep,rel_db):
     for p in pk:
         a=p
         while a>0 and e[a]>0.3*e[p] and p-a<30: a-=1
-        t.append(a*0.001); v.append(e[p])
-    v=np.array(v); vel=np.clip(40+87*(20*np.log10(v/ref)+18)/18,30,127).astype(int)
+        t.append(a*h/sr); v.append(e[p])
+    v=np.array(v); vel=np.clip(127+57*(20*np.log10(v/ref))/max(-rel_db,6),70,127).astype(int)
     return np.array(t),vel
 mf=mido.MidiFile(ticks_per_beat=TPQ); tm=mido.MidiTrack(); mf.tracks.append(tm)
 tm.append(mido.MetaMessage('time_signature',numerator=12,denominator=8,time=0)); prev=0
 for t,b in pts:
     tk=t2tick(t); tm.append(mido.MetaMessage('set_tempo',tempo=int(60e6/b),time=tk-prev)); prev=tk
-for name,note,minsep,rel in [('Snare',38,0.09,-16),('Kick',36,0.09,-16)]:
-    t,vel=hits(name,minsep,rel); t=t[t>29.0]; vel=vel[-len(t):] if len(t) else vel
+for name,note,minsep,rel in [("Snare",38,0.09,-3),("Kick",36,0.09,-9)]:
+    t,vel=hits(name,minsep,rel); m_=t>29.0; t=t[m_]; vel=vel[m_]
     print(f'{name}: {len(t)} golpes, velocidad media {vel.mean():.0f}')
     tr=mido.MidiTrack(); mf.tracks.append(tr); tr.append(mido.MetaMessage('track_name',name=name,time=0)); ev=[]
     for ti,vi in zip(t,vel): a=t2tick(ti); ev+= [(a,1,vi),(a+TPQ//8,0,0)]
