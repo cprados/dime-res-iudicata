@@ -296,16 +296,16 @@
     <ITEM
       POSITION 0
       SNAPOFFS 0
-      LENGTH 29.6
+      LENGTH 36
       LOOP 1
       ALLTAKES 0
       FADEIN 1 0 0 1 0 0 0 1 0 0 1 0 0
-      FADEOUT 1 0.3 0 1 0 0 0 1 0 0 1 0 0
+      FADEOUT 1 0.5 0 1 0 0 0 1 0 0 1 0 0
       MUTE 0 0
       SEL 0
       IGUID {A4E81933-5E2F-492C-A519-5AFE3FBA89B0}
       IID 2
-      NAME Intro
+      NAME "Intro (cola larga)"
       VOLPAN 1 0 1 -1
       SOFFS 0
       PLAYRATE 1 1 0 -1 0 0.0025
