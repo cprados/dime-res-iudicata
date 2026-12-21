@@ -612,6 +612,7 @@
       FADEOUT 1 0 0 1 0 0 0 1 0 0 1 0 0
       MUTE 0 0
       SEL 0
+      GROUP 1
       IGUID {F2EECD16-75A5-4BD6-BBA8-363DC9825246}
       IID 1
       NAME "1_1_09 Dime (CD)_(Vocals)_(No Reverb).wav"
@@ -2600,6 +2601,7 @@
       FADEOUT 1 0 0 1 0 0 0 1 0 0 1 0 0
       MUTE 0 0
       SEL 0
+      GROUP 1
       IGUID {B33351B0-8662-42EE-BF5F-CFE7D626A592}
       IID 902
       NAME "1_1_09 Dime (CD)_(Vocals)_(No Reverb).wav"
@@ -2751,6 +2753,7 @@
       FADEOUT 1 0 0 1 0 0 0 1 0 0 1 0 0
       MUTE 0 0
       SEL 0
+      GROUP 1
       IGUID {50DBB817-E972-4CE5-8615-AB652574DB60}
       IID 903
       NAME "1_1_09 Dime (CD)_(Vocals)_(No Reverb).wav"
@@ -3073,6 +3076,7 @@
       FADEOUT 1 0.8 0 1 0 0 0 1 0 0 1 0 0
       MUTE 0 0
       SEL 0
+      GROUP 1
       IGUID {E05DFF63-2074-42FA-B0C2-962192F63EDC}
       IID 905
       NAME "1_1_09 Dime (CD)_(Vocals)_(No Reverb).wav"
