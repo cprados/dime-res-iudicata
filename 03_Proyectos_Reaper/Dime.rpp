@@ -787,7 +787,7 @@
       WAK 0 0
       BYPASS 0 0 0
       <JS sstillwell/rbj4eq ""
-        3 3 2 0 2 2 1 3.5 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+        3 -1 2 -4 2 2 1 3.5 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
       >
       FLOATPOS 0 0 0 0
       FXID {53B6F6D2-4F82-4718-B208-3D6EAE6CC641}
@@ -2327,6 +2327,13 @@
       LASTSEL 0
       DOCKED 0
       BYPASS 0 0 0
+      <JS sstillwell/hpflpf ""
+        250 20000 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      FLOATPOS 0 0 0 0
+      FXID {C038D73D-7A67-4AA0-BA29-667E76F02ABF}
+      WAK 0 0
+      BYPASS 0 0 0
       <VST "VST3: ValhallaSupermassive (Valhalla DSP, LLC)" ValhallaSupermassive.vst3 0 "" 588216008{565354734D617376616C68616C6C6173} ""
         yHYPI+5e7f4CAAAAAQAAAAAAAAACAAAAAAAAAAIAAAABAAAAAAAAAAIAAAAAAAAAIQMAAAEAAAD//wAA
         EQMAAAEAAABWc3RXAAAACAAAAAEAAAAAQ2NuSwAAAvlGQkNoAAAAAnNNYXMABgABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
@@ -2816,6 +2823,13 @@
       SHOW 0
       LASTSEL 0
       DOCKED 0
+      BYPASS 0 0 0
+      <JS sstillwell/hpflpf ""
+        300 20000 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      FLOATPOS 0 0 0 0
+      FXID {9814656E-1A36-4E01-ACCD-807D54EC35A0}
+      WAK 0 0
       BYPASS 0 0 0
       <VST "VST3: TDR Nova (Tokyo Dawn Labs)" "TDR Nova.vst3" 0 "" 1561116758{56535454643561746472206E6F766100} ""
         VsAMXe5e7f4EAAAAAQAAAAAAAAACAAAAAAAAAAQAAAAAAAAACAAAAAAAAAACAAAAAQAAAAAAAAACAAAAAAAAAOsOAAABAAAA//8AAA==
