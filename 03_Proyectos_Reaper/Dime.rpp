@@ -615,7 +615,7 @@
     PEAKCOL 31223446
     BEAT -1
     AUTOMODE 0
-    VOLPAN 0.863510 0.00 -1 -1 1
+    VOLPAN 0.710015 0.00 -1 -1 1
     MUTESOLO 0 0 0
     IPHASE 0
     PLAYOFFS 0 1
@@ -642,7 +642,7 @@
         3 4 2 3 2 2 1 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
       >
       FLOATPOS 0 0 0 0
-      FXID {639786A0-F75A-48AD-83F8-4DEF091DA8D7}
+      FXID {23170757-C0FF-455A-9C9A-CD592AAA9EF7}
       WAK 0 0
     >
     <ITEM
@@ -673,7 +673,7 @@
     PEAKCOL 30562936
     BEAT -1
     AUTOMODE 0
-    VOLPAN 0.219744 0.40 -1 -1 1
+    VOLPAN 0.276641 0.40 -1 -1 1
     MUTESOLO 0 0 0
     IPHASE 0
     PLAYOFFS 0 1
@@ -692,7 +692,7 @@
     MIDIOUT -1 -1
     MAINSEND 1 0
     <VOLENV2
-      EGUID {E3803066-E40E-4D31-8C47-C055A69E6DE4}
+      EGUID {A09CC13D-37B1-4C30-884D-7D0A1947A37B}
       ACT 1 -1
       VIS 1 1 1
       LANEHEIGHT 0 0
@@ -772,21 +772,21 @@
         3 3 2 0 2 2 1 3.5 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
       >
       FLOATPOS 0 0 0 0
-      FXID {8D090489-E796-4919-899A-3CD88E78F5F3}
+      FXID {53B6F6D2-4F82-4718-B208-3D6EAE6CC641}
       WAK 0 0
       BYPASS 0 0 0
       <JS utility/volume ""
-        8 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+        4 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
       >
       FLOATPOS 0 0 0 0
-      FXID {46D9DEF7-06F9-426B-9947-7D0F9507410B}
+      FXID {56F7AC37-E688-4751-844A-D2D9BB208B85}
       WAK 0 0
       BYPASS 0 0 0
       <JS loser/Saturation ""
         60 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
       >
       FLOATPOS 0 0 0 0
-      FXID {64E3C3A7-CFF3-4538-AACD-82C77A85FFD1}
+      FXID {310FBEAE-3EA9-409E-B34F-B854183FE72B}
       WAK 0 0
     >
     <ITEM
@@ -2444,14 +2444,14 @@
     MIDIOUT -1 -1
     MAINSEND 1 0
     <VOLENV2
-      EGUID {BBD6EB45-2550-4A60-A499-0C4BCEC7D6BE}
+      EGUID {50551EE6-E081-4764-ACD0-3EF8B3534575}
       ACT 1 -1
       VIS 1 1 1
       LANEHEIGHT 0 0
       ARM 0
       DEFSHAPE 0 -1 -1
-      PT 0 1.778279 0
-      PT 30 1.778279 0
+      PT 0 1.412538 0
+      PT 30 1.412538 0
       PT 30.8 1.000000 0
     >
     <FXCHAIN
@@ -2595,14 +2595,14 @@
     MIDIOUT -1 -1
     MAINSEND 1 0
     <VOLENV2
-      EGUID {B52A72D9-8A89-4A19-B8C0-DF45D51E5597}
+      EGUID {81976486-732C-4B2D-85E9-F48C88EF0231}
       ACT 1 -1
       VIS 1 1 1
       LANEHEIGHT 0 0
       ARM 0
       DEFSHAPE 0 -1 -1
-      PT 0 1.778279 0
-      PT 30 1.778279 0
+      PT 0 1.412538 0
+      PT 30 1.412538 0
       PT 30.8 1.000000 0
     >
     <FXCHAIN
@@ -2722,12 +2722,12 @@
       >
     >
   >
-  <TRACK {93A4E759-0B16-4F6C-A9A3-9C12464C4402}
+  <TRACK {67D4CE3D-5786-411B-A676-EB95B327CB87}
     NAME "Marimba (eco y color)"
     PEAKCOL 30562936
     BEAT -1
     AUTOMODE 0
-    VOLPAN 0.255221 -0.15 -1 -1 1
+    VOLPAN 0.180683 -0.15 -1 -1 1
     MUTESOLO 0 0 0
     IPHASE 0
     PLAYOFFS 0 1
@@ -2741,12 +2741,12 @@
     INQ 0 0 0 0.5 100 0 0 100
     NCHAN 2
     FX 1
-    TRACKID {93A4E759-0B16-4F6C-A9A3-9C12464C4402}
+    TRACKID {67D4CE3D-5786-411B-A676-EB95B327CB87}
     PERF 0
     MIDIOUT -1 -1
     MAINSEND 1 0
     <VOLENV2
-      EGUID {53013BDC-7B01-4C32-84BC-485E54A7C880}
+      EGUID {6320EA2B-C91A-4D25-92EC-90400A455DED}
       ACT 1 -1
       VIS 1 1 1
       LANEHEIGHT 0 0
@@ -2819,28 +2819,28 @@
       MULTIFXLINK 0
       PRESETNAME Default
       FLOATPOS 0 0 0 0
-      FXID {B58B6042-722A-4F27-81C0-69B385FA4073}
+      FXID {9257916F-09C6-4D1A-93F1-C5C9A0683BF6}
       WAK 0 0
       BYPASS 0 0 0
       <JS sstillwell/rbj4eq ""
         2 -6 2 0 2 2 1 4 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
       >
       FLOATPOS 0 0 0 0
-      FXID {95B27BFB-1BB6-4740-ACC1-CCA3FCCC3D46}
+      FXID {C35E9EE8-2C67-4645-BFA7-13D9939A77A6}
       WAK 0 0
       BYPASS 0 0 0
       <JS sstillwell/chorus_stereo ""
         18 2 0.4 0.5 -3 -3 0.1 0.25 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
       >
       FLOATPOS 0 0 0 0
-      FXID {A402CDB6-02A1-4478-8455-37025808B14E}
+      FXID {E129C4FD-5DA4-4888-BF6D-293423B1EFA4}
       WAK 0 0
       BYPASS 0 0 0
       <JS sstillwell/delay_pong ""
         318 -11 0 0 -120 90 0.25 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
       >
       FLOATPOS 0 0 0 0
-      FXID {72B3487B-1DB1-4068-A8D3-9873F8136D73}
+      FXID {2853747D-73B5-435C-9CF3-4C34D7DCABA6}
       WAK 0 0
     >
     <ITEM
@@ -2853,25 +2853,25 @@
       FADEOUT 1 0.5 0 1 0 0 0 1 0 0 1 0 0
       MUTE 0 0
       SEL 0
-      IGUID {C09C48AB-D59B-4933-B41F-18C9F0F4B044}
+      IGUID {C48725EB-49AB-4EB4-8832-DCF5421554B9}
       IID 904
       NAME Teclado
       VOLPAN 1 0 1 -1
       SOFFS 29
       PLAYRATE 1 1 0 -1 0 0.0025
       CHANMODE 0
-      GUID {F1FD6C90-66DC-4423-8B7F-C3B8B157A7C4}
+      GUID {BEB3E7EA-8D20-4BF8-9F6C-EDAB8ECC9FFD}
       <SOURCE WAVE
         FILE "..\02_Pistas_separadas\Marimba.wav"
       >
     >
   >
-  <TRACK {679373A9-58E1-4ACD-8BF3-FB880E0679E9}
+  <TRACK {7526D58E-FE9F-45E5-8FB1-0AB187838F20}
     NAME "Voz intro (cuerpo)"
     PEAKCOL 19444966
     BEAT -1
     AUTOMODE 0
-    VOLPAN 0.512861 0.00 -1 -1 1
+    VOLPAN 0.257039 0.00 -1 -1 1
     MUTESOLO 0 0 0
     IPHASE 0
     PLAYOFFS 0 1
@@ -2885,7 +2885,7 @@
     INQ 0 0 0 0.5 100 0 0 100
     NCHAN 2
     FX 1
-    TRACKID {679373A9-58E1-4ACD-8BF3-FB880E0679E9}
+    TRACKID {7526D58E-FE9F-45E5-8FB1-0AB187838F20}
     PERF 0
     MIDIOUT -1 -1
     MAINSEND 1 0
@@ -2950,7 +2950,7 @@
       MULTIFXLINK 0
       PRESETNAME Default
       FLOATPOS 0 0 0 0
-      FXID {D5C988EC-4C53-4EE4-A2A6-331D10D1339A}
+      FXID {FE8111AC-343A-4193-9003-07B1564A5AEF}
       WAK 0 0
       BYPASS 0 0 0
       <VST "VST3: TDR Kotelnikov (Tokyo Dawn Labs)" "TDR Kotelnikov.vst3" 0 "" 352202470{56535454643936746472206B6F74656C} ""
@@ -2980,28 +2980,28 @@
       MULTIFXLINK 0
       PRESETNAME Default
       FLOATPOS 0 0 0 0
-      FXID {D12B2C9F-65DF-4F15-B3DB-7413E20C2F8D}
+      FXID {8929860A-FB0C-44F6-80B0-6BB8B946E5BB}
       WAK 0 0
       BYPASS 0 0 0
       <JS sstillwell/rbj4eq ""
         3 5 2 4 2 3 1 -1 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
       >
       FLOATPOS 0 0 0 0
-      FXID {EF958990-A2B6-426F-B4F9-303E1279A93D}
+      FXID {C08B3DE0-1D3E-4EE2-A005-248019A926EE}
       WAK 0 0
       BYPASS 0 0 0
       <JS sstillwell/1175 ""
         -26 5 4 200 200 100 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
       >
       FLOATPOS 0 0 0 0
-      FXID {E0529AFE-D0A4-40C1-81B6-FBCB77E105B2}
+      FXID {F1C8C45A-98EC-4219-A0E8-0A326C395E44}
       WAK 0 0
       BYPASS 0 0 0
       <JS loser/Saturation ""
         50 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
       >
       FLOATPOS 0 0 0 0
-      FXID {8A196FCB-EE0C-494C-8D6F-25F660EAFC72}
+      FXID {5CBA4D90-87B0-49D8-ACD4-3AFF341FB76D}
       WAK 0 0
     >
     <ITEM
@@ -3014,14 +3014,14 @@
       FADEOUT 1 0.8 0 1 0 0 0 1 0 0 1 0 0
       MUTE 0 0
       SEL 0
-      IGUID {4236D54C-AA56-4977-A034-688FFF7217A6}
+      IGUID {E05DFF63-2074-42FA-B0C2-962192F63EDC}
       IID 905
       NAME "1_1_09 Dime (CD)_(Vocals)_(No Reverb).wav"
       VOLPAN 1 0 1 -1
       SOFFS 0
       PLAYRATE 1 1 0 -1 0 0.0025
       CHANMODE 2
-      GUID {55CE0685-CF46-4B7E-B97D-0F2E4CC4471D}
+      GUID {66B81685-7D41-4060-9F9A-9212141C70C7}
       <SOURCE WAVE
         FILE "..\02_Pistas_separadas\Voz.wav"
       >
