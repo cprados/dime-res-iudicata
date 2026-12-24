@@ -1,0 +1,42 @@
+CD/09 Dime (CD).wav,01_Originales/Dime_CD.wav
+09 Dime.mp3,01_Originales/Dime_MP3.mp3
+Dime.doc,01_Originales/Dime_letra_y_acordes.doc
+Separacion_WAV/3_Voz_sin_reverb/1_1_09 Dime (CD)_(Vocals)_(No Reverb).wav,02_Pistas_separadas/Voz_sin_reverb.wav
+Separacion_WAV/3_Voz_sin_reverb/Voz_coros_afinados.wav,02_Pistas_separadas/Voz_sin_reverb_coros_afinados.wav
+Separacion_WAV/1_Instrumentos/1_09 Dime (CD)_(Guitar).wav,02_Pistas_separadas/Guitarra.wav
+Separacion_WAV/1_Instrumentos/1_09 Dime (CD)_(Bass).wav,02_Pistas_separadas/Bajo.wav
+Separacion_WAV/7_Teclados_xlance/1_09 Dime (CD)_(Keys).wav,02_Pistas_separadas/Marimba.wav
+Separacion_WAV/7_Teclados_xlance/Intro_v8_MP3_instrum_brillo.wav,02_Pistas_separadas/Intro_teclado.wav
+Separacion_WAV/9_Bateria_MP3_sincronizada.wav,02_Pistas_separadas/Bateria_sincronizada.wav
+Separacion_WAV/1_09 Dime (CD)_(Vocals).wav,02_Pistas_separadas/Material_de_apoyo/Voz_con_reverb.wav
+Mezcla/Golpes_bombo.mid,Recursos/MIDI/Golpes_bombo.mid
+Mezcla/Golpes_caja.mid,Recursos/MIDI/Golpes_caja.mid
+Samples,Recursos/Samples_bateria
+09-dime_bs6stem_mt_0_bass.mp3,02_Pistas_separadas/Material_de_apoyo/mvsep_bajo.mp3
+09-dime_bs6stem_mt_0_drums.mp3,02_Pistas_separadas/Material_de_apoyo/mvsep_bateria.mp3
+09-dime_bs6stem_mt_0_guitar.mp3,02_Pistas_separadas/Material_de_apoyo/mvsep_guitarra.mp3
+09-dime_bs6stem_mt_0_instrum.mp3,02_Pistas_separadas/Material_de_apoyo/mvsep_instrumental.mp3
+09-dime_bs6stem_mt_0_other.mp3,02_Pistas_separadas/Material_de_apoyo/mvsep_otros.mp3
+09-dime_bs6stem_mt_0_piano.mp3,02_Pistas_separadas/Material_de_apoyo/mvsep_piano.mp3
+09-dime_bs6stem_mt_0_vocals.mp3,02_Pistas_separadas/Material_de_apoyo/mvsep_voz.mp3
+Mezcla/Dime (remaster 2026) v2.wav,04_Canciones/Dime_v2_brillo.wav
+Mezcla/Dime (remaster 2026) v2.mp3,04_Canciones/Dime_v2_brillo.mp3
+Mezcla/Dime - Mezcla.rpp,03_Proyectos_Reaper/Dime_v2_brillo.rpp
+Mezcla/Dime (remaster 2026) v3 abierta.wav,04_Canciones/Dime_v3_abierta.wav
+Mezcla/Dime (remaster 2026) v3 abierta.mp3,04_Canciones/Dime_v3_abierta.mp3
+Mezcla/Dime - Mezcla (abierta).rpp,03_Proyectos_Reaper/Dime_v3_abierta.rpp
+Mezcla/Dime (remaster 2026) v4.wav,04_Canciones/Dime_v4_marimba.wav
+Mezcla/Dime (remaster 2026) v4.mp3,04_Canciones/Dime_v4_marimba.mp3
+Mezcla/Dime - Mezcla (v4).rpp,03_Proyectos_Reaper/Dime_v4_marimba.rpp
+Mezcla/Dime (remaster 2026) v6.wav,04_Canciones/Dime_v6_transicion_intro.wav
+Mezcla/Dime (remaster 2026) v6.mp3,04_Canciones/Dime_v6_transicion_intro.mp3
+Mezcla/Dime - Mezcla (v6).rpp,03_Proyectos_Reaper/Dime_v6_transicion_intro.rpp
+Mezcla/Dime (remaster 2026) v7.wav,04_Canciones/Dime_v7_coros_afinados.wav
+Mezcla/Dime (remaster 2026) v7.mp3,04_Canciones/Dime_v7_coros_afinados.mp3
+Mezcla/Dime - Mezcla (v7).rpp,03_Proyectos_Reaper/Dime_v7_coros_afinados.rpp
+Mezcla,_Para_borrar/Mezcla
+Separacion_WAV,_Para_borrar/Separacion_WAV
+CD,_Para_borrar/CD
+MIDI,_Para_borrar/MIDI
+MIDI_v2,_Para_borrar/MIDI_v2
+MIDI_v3,_Para_borrar/MIDI_v3
