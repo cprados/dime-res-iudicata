@@ -43,5 +43,11 @@ Hay un solo proyecto, `03_Proyectos_Reaper/Dime.rpp`, con la mezcla aprobada. El
 - **Bajo:** transcrito entero (485 notas) y comparado con los acordes. La línea es muy regular y casi todo encaja. En el .doc, el símbolo tras el acorde (sale como "(" al extraerlo) es séptima mayor. En la parte rara el .doc dice B7, pero guitarra y teclado tocan La#, es decir, Si con séptima mayor; el bajo daba La en 2:37,7 · 2:39,1 · 3:38,7 · 3:53,9 · 4:08,9 y se subió un semitono. Afinadas además 2:51,0 (Do), 3:09,8 (Sib), 3:32,8 y 3:46,1 (Fa). Script: `historico/bajo_corregir.py`. Aprobado.
 - **Barro:** dar protagonismo a la marimba (+3 dB a 315 Hz, saturación, eco y más reverb) subió la zona de 250-500 Hz 1,6 dB. Se quitó ese refuerzo, se recortaron 2,5 dB a 500 Hz en la marimba y se pusieron cortagraves (JS hpflpf) en el eco (300 Hz) y la reverb (250 Hz): queda en −11,4 dB, frente a −10,0 antes de corregirlo y −11,6 antes de realzar la marimba.
 
+## Y aunque no estés
+- `05_Y_aunque_no_estes` es independiente de `Dime`: un máster nuevo de la misma interpretación, mezclado aparte. Va un 1,3 % más lento que el CD y unas 34 centésimas más grave; `Herramientas/map.npy` da la equivalencia de tiempos.
+- Suena mejor que cualquier remezcla de pistas separadas con IA, así que solo se corrigen notas encima del máster, sumando la diferencia. No remezclarlo.
+- En los textos y nombres de archivo no se nombra a quien lo mezcló.
+- `Alternativas` e `Intermedios` no se suben a GitHub.
+
 ## Pendiente u opcional
 - Caja más trabajada: la pista "Caja nueva (Sitala)" tiene los golpes preparados, sin sample cargado y en mute.

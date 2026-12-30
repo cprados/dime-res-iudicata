@@ -16,6 +16,7 @@ Remezcla de «Dime», del grupo **Res Iudicata**, grabada en noviembre de 1996 e
 | `02_Pistas_separadas` | Las pistas que usa la mezcla, una por instrumento. En `Material_de_apoyo`, el resto de lo necesario para rehacerlas |
 | `03_Proyectos_Reaper` | El proyecto de la mezcla definitiva |
 | `04_Canciones` | La canción terminada: `Dime.wav` y `Dime.mp3` |
+| `05_Y_aunque_no_estes` | Otro máster de la misma interpretación, mezclado aparte, con los coros y el bajo corregidos. Se explica en su [LEEME.md](05_Y_aunque_no_estes/LEEME.md) |
 | `NAM` | Amplificadores para el bajo. No mover ni renombrar. No están en GitHub, por ser de terceros |
 | `Recursos` | MIDI de los golpes de caja y bombo, portada (`Portada`) y samples de batería (tampoco están en GitHub; la mezcla no los usa) |
 | `Herramientas` | Scripts para exportar, etiquetar y medir; en `historico`, los usados durante el trabajo |
